@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Report Item</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+SSU Lost & Found
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="how.html">How It Works</a></li>
+
+<li><a href="report.html" class="active">Report Item</a></li>
+
+<li><a href="lost.html">Lost Items</a></li>
+
+</ul>
+
+</nav>
+
+<section class="report-page">
+
+<div class="report-container">
+
+<input type="text"id="itemName"
+placeholder="Item Name">
+
+<input type="text"
+id="description"
+placeholder="Description">
+
+<input type="text"
+id="location"
+placeholder="Location">
+
+<select id="category">
+
+<option value="Lost">
+Lost Item
+</option>
+
+<option value="Found">
+Found Item
+</option>
+
+</select>
+
+<input type="date"
+id="reportDate">
+
+<input type="time"
+id="reportTime">
+
+<input type="file"
+id="image">
+
+<button onclick="submitReport()">
+Submit Report
+</button>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

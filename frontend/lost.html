@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Lost Items</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+SSU Lost & Found
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="how.html">How It Works</a></li>
+
+<li><a href="report.html">Report Item</a></li>
+
+<li><a href="lost.html" class="active">Lost Items</a></li>
+
+</ul>
+
+</nav>
+
+<section class="lost-page">
+
+<h1>
+Lost & Found Items
+</h1>
+
+<div class="lost-search">
+
+<input type="text"
+id="lostSearch"
+placeholder="Search lost or found item...">
+
+<button onclick="searchItems()">
+
+Search
+
+</button>
+
+</div>
+
+<p id="searchResultMessage"></p>
+
+<div class="category-buttons">
+
+<div class="category-buttons">
+
+    <button id="lostBtn"
+    onclick="filterItems('Lost')">
+
+        Lost Items
+
+    </button>
+
+    <button id="foundBtn"
+    onclick="filterItems('Found')">
+
+        Found Items
+
+    </button>
+
+</div>
+
+</div>
+
+<p id="searchResultMessage"></p>
+
+<div id="reports"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
