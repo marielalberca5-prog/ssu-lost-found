@@ -22,7 +22,7 @@ function showNotification(message,type){
 }
 
 const API_URL =
-"http://localhost:5000";
+"https://ssu-lost-found-1.onrender.com";
 
 async function submitReport(){
 
